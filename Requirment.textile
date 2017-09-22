@@ -11,7 +11,7 @@ Create html pages for mail template.
 
 
 Note
-   a. page should be responsive. it should work in all browsers and mobile device without breaking.
+   a. page should be responsive so use bootstrap. it should work in all browsers and mobile device without breaking.
 
    b. css for every page should be with that HTML
 
