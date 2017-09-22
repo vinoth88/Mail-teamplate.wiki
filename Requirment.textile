@@ -1,0 +1,20 @@
+Create html pages for mail template.
+
+
+1. Welcome email after signup
+
+2.Email to reset the password
+
+3. Email to Accept invitation for collaborating.
+
+4. Notification email after accepting the invitation.
+
+
+Note
+   a. page should be responsive. it should work in all browsers and mobile device without breaking.
+
+   b. css for every page should be with that HTML
+
+   c. Logo , colours and font should be used as directed.
+   
+    
